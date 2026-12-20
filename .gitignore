@@ -1,0 +1,19 @@
+
+# Password vault files
+*_vault.txt
+
+# Executable files
+*.exe
+
+# Temporary files
+*.tmp
+
+# Build files
+*.o
+*.obj
+
+# User data
+users.txt
+
+tempCodeRunnerFile.cpp
+.vscode/
